@@ -1,0 +1,124 @@
+
+<h1>
+<p 
+class=
+"buo-estate-button">
+  BUO ESTATE 
+  </p>
+<style>
+  .buo-estate-button{
+    background-color: black;
+    color :blue;
+    border-radius: 10px 10px;
+  width:159px;
+  height:29px;
+  border:none;
+ font-style: italic;
+font-weight: bold;
+font-style: 14;
+
+
+  }
+</style>
+   <h2>
+ <p>Book Your Apartment With Us
+</h2>
+</p>
+<style>
+  .add-button{
+    color: ghostwhite;
+    background-color :black;
+    width :99px;
+    height:29px;
+    border:none;
+    border-radius: 19px;
+    font-weight:bold ;
+    cursor: pointer;
+    font-size: 14;
+    margin-left: 19px;
+   border-radius: 10px 30px;
+   padding-top: 10px 20px;
+  z-index: 1;
+  }
+  
+</style>
+
+<p >
+2-bedroom</p>
+3-bedroom & more 
+<p>neat, spacious, and inside better environment!  </p>
+<p>Just come with your bag, we go do the rest.  </p>
+ <p>📞Call me now make I hook you up sharp</p>
+ 
+ <button 
+ class=
+ "book-button">
+   Book now
+ </button>
+ <style>
+   .book-button{
+     color:white;
+     background-color: black;
+    width :99px;
+    height:29px;
+    border:none;
+    border-radius: 19px;
+    font-weight:bold ;
+    cursor: pointer;
+    font-size:15;
+   border-radius: 10px 30px;
+   padding-top: 10px 20px;
+  z-index: 1;
+}
+ </style>
+ <button
+ class="
+ add-button">
+   Add to Cart
+ </button>
+ <p>
+   <button 
+   class="link-button">
+     <a 
+     href="https://whatsapp.com/channel/0029Vb6vm09C1Fu6vCOvKd0c
+     "target=
+     "_blank"
+     >Link to Whatsapp
+
+ </a>
+ </button>
+</p>
+ <style>
+   .link-button{
+     background-color:darkgreen;
+    border-radius:10px 20px;
+    font-size:20px;
+    width:159px;
+    height:23px;
+    cursor:pointer;
+    font-weight:bold;
+    border: none;
+   }
+ </style>
+<button
+class=
+"Facebook-button"
+><a
+ href=
+ "https://whatsapp.com/channel/0029Vb6vm09C1Fu6vCOvKd0c"
+ target="
+ _blank"
+ >Link to Facebook 
+ </a>
+ </button>
+<style>
+.Facebook-button{
+  background-color:gold;
+  color : black ;
+  border:none;
+  border-radius: 10px 20px;
+  width:159px;
+  height:23px;
+  font-size: 20px;
+}
+</style>
